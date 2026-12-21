@@ -1,11 +1,15 @@
-## 文章 · Essays
+# AI-Native
 
-### [为什么每个人用上 AI 都快了，公司办事还这么慢？](https://youshuad.github.io/youshuad/)
+[系列首页](https://youshuad.github.io/AI-Native/) · [English](https://youshuad.github.io/AI-Native/en.html) · [更新说明](PUBLISHING.md)
 
-客服三秒就回了消息，两天后你还不知道能不能换到一双合脚的鞋。员工处理任务和顾客等到结果，各有一只钟。谁在管第二只钟？
+当 AI 能接手越来越多的日常工作，企业该如何重新分工？这个系列从日常生活和商业实践出发，讨论人、技术与组织的关系。
 
-### [If AI Makes Everyone Faster, Why Is the Company Still So Slow?](https://youshuad.github.io/youshuad/en.html)
+As AI takes on more of the daily work, how should we organize companies? Essays on people, technology, and the way we work.
 
-Support replies in three seconds. Two days later, you still don’t know if you can get shoes that fit. One clock measures how long a task takes. The other measures how long the customer waits. Who’s watching the second clock?
+## 01 · [为什么每个人用上 AI 都快了，公司办事还这么慢？](https://youshuad.github.io/AI-Native/ai-native-organization.zh.html)
 
-[![Two clocks](https://github.com/youshuad/youshuad/raw/main/images/two-clocks.jpg)](https://youshuad.github.io/youshuad/)
+[If AI Makes Everyone Faster, Why Is the Company Still So Slow?](https://youshuad.github.io/AI-Native/ai-native-organization.en.html)
+
+[![为什么每个人用上 AI 都快了，公司办事还这么慢？](images/two-clocks.jpg)](https://youshuad.github.io/AI-Native/ai-native-organization.zh.html)
+
+[中文 Markdown](ai-native-organization.zh.md) · [English Markdown](ai-native-organization.en.md)

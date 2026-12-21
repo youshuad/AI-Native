@@ -1,6 +1,6 @@
 # 为什么每个人用上 AI 都快了，公司办事还这么慢？
 
-中文 · [English](./ai-native-organization.en.md) · [阅读网页版](https://youshuad.github.io/youshuad/)
+中文 · [English](./ai-native-organization.en.md) · [阅读网页版](https://youshuad.github.io/AI-Native/ai-native-organization.zh.html)
 
 ![跑者冲过秒表，另一只钟上有人守着包裹等待](./images/two-clocks.jpg)
 

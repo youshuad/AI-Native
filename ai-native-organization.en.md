@@ -1,6 +1,6 @@
 # If AI Makes Everyone Faster, Why Is the Company Still So Slow?
 
-[中文版](./ai-native-organization.zh.md) · English · [Read on the web](https://youshuad.github.io/youshuad/en.html)
+[中文版](./ai-native-organization.zh.md) · English · [Read on the web](https://youshuad.github.io/AI-Native/ai-native-organization.en.html)
 
 ![A runner races across a stopwatch while a customer waits on the other clock](./images/two-clocks.jpg)
 

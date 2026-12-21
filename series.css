@@ -1,0 +1,11 @@
+.shelf{width:var(--wide);margin:0 auto 8vh}
+.shelf h1{text-align:left;font:700 clamp(64px,10vw,134px)/1 Georgia,serif;letter-spacing:-.075em;margin:0 0 22px}
+.shelf h1 span{color:#df481a}
+.shelf .topic{text-align:left;letter-spacing:.12em;margin-bottom:14px}
+.lead{max-width:630px;font-size:clamp(17px,2vw,21px);line-height:1.75;margin:0 0 48px}
+.entry{display:grid;grid-template-columns:1.25fr 1fr;gap:4%;align-items:center;border-top:1px solid var(--rule);padding:36px 0}
+.entry h2{margin:12px 0;font:700 clamp(23px,2.15vw,32px)/1.4 Georgia,"Songti SC",serif;letter-spacing:-.02em;padding:0;border:0;text-wrap:balance;color:inherit}
+.entry p{color:#414a62;line-height:1.75;margin:12px 0 18px}
+.entry b{color:var(--red);font-size:14px}
+.entry small{font-size:12px;letter-spacing:.12em}
+@media(max-width:780px){.entry{display:block;padding:26px 0}.entry img{margin-bottom:22px}.lead{margin-bottom:30px}.shelf{width:89vw}}
