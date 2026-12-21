@@ -1,6 +1,8 @@
 # If AI Makes Everyone Faster, Why Is the Company Still So Slow?
 
-[中文版](./ai-native-organization.zh.md) · English
+[中文版](./ai-native-organization.zh.md) · English · [Read on the web](https://youshuad.github.io/youshuad/en.html)
+
+![A runner races across a stopwatch while a customer waits on the other clock](./images/two-clocks.jpg)
 
 Imagine you buy a pair of running shoes online. You usually wear a 42, but these feel tight. You ask customer service if you can go up a size.
 
@@ -39,6 +41,8 @@ That gets me thinking about factories.
 Picture a small furniture workshop. A cabinetmaker takes an order, picks the wood, measures, cuts, sands, and assembles the pieces. If something’s missing, she goes looking for it. If you want to know where the order stands, ask her.
 
 Give everyone in the shop a set of power tools and output will rise. If orders grow tenfold, the owner will probably still be looking for a lot more experienced cabinetmakers.
+
+![From a cabinetmaker’s bench to a furniture production line](./images/workshop.jpg)
 
 An engineer with the chance to design a factory from scratch would start with a different set of questions.
 
@@ -209,5 +213,7 @@ But suppose we started with a blank sheet of paper. We wrote down what the custo
 That’s the question I think the industrial era leaves us with.
 
 As for the runner with a race on Saturday, he’ll probably never know how many language models the company used, how many departments it had, or how many meetings it held.
+
+![An evening run by the river in shoes that fit](./images/friday.jpg)
 
 All he knows is that when he headed out for an easy run on Friday evening, he was wearing shoes that fit.
