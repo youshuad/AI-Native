@@ -4,5 +4,11 @@
     "cover": "images/two-clocks.jpg",
     "zh": "客服三秒就回了消息，两天后你还不知道能不能换到一双合脚的鞋。员工处理任务和顾客等到结果，各有一只钟。谁在管第二只钟？",
     "en": "Support replies in three seconds. Two days later, you still don’t know if you can get shoes that fit. One clock measures how long a task takes. The other measures how long the customer waits. Who’s watching the second clock?"
+  },
+  {
+    "slug": "who-follows-up",
+    "cover": "images/holding-the-thread.jpg",
+    "zh": "搬家公司、物业和 IT 都确认了周六早上九点。三方都准时到场，为什么一车家具还是上不了楼？从那通三分钟的电话，看看一个人究竟在替公司盯什么。",
+    "en": "The movers, the building manager, and IT all agreed on nine o’clock. Everyone showed up on time. So why couldn’t the furniture get upstairs? A three-minute call reveals the work between the boxes on an org chart."
   }
 ]

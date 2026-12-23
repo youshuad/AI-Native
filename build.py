@@ -40,6 +40,8 @@ for zh in (True,False):
         body=body.replace(f'<h2>{h}</h2>',f'<h2 id="s{n}"><small>{n:02}</small>{label}</h2>')
         links+=f'<a href="#s{n}">{n:02}　{label}</a>'
     display=title.replace('，','，<br>',1).replace('Faster, ','Faster,<br>') if slug=='ai-native-organization' else title
+    if slug=='who-follows-up':
+        display=title.replace('，','，<br>').replace('Have to','Have<br>to')
     html=f"""<!doctype html>
 <html lang="{'zh-CN' if zh else 'en'}">
 <head>
