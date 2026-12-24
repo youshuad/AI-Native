@@ -6,6 +6,14 @@
 
 As AI takes on more of the daily work, how should we organize companies? Essays on people, technology, and the way we work.
 
+## 03 · [当 AI 能把事情办完，谁来拍板？](https://youshuad.github.io/AI-Native/who-decides.zh.html)
+
+[When AI Can Do the Work, Who Makes the Call?](https://youshuad.github.io/AI-Native/who-decides.en.html)
+
+[![当 AI 能把事情办完，谁来拍板？](images/last-slot.jpg)](https://youshuad.github.io/AI-Native/who-decides.zh.html)
+
+[中文 Markdown](who-decides.zh.md) · [English Markdown](who-decides.en.md)
+
 ## 02 · [公司为什么总需要一个人盯着，事情才能办完？](https://youshuad.github.io/AI-Native/who-follows-up.zh.html)
 
 [Why Does Someone Always Have to Follow Up to Get Things Done?](https://youshuad.github.io/AI-Native/who-follows-up.en.html)

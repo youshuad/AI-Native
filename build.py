@@ -42,6 +42,8 @@ for zh in (True,False):
     display=title.replace('，','，<br>',1).replace('Faster, ','Faster,<br>') if slug=='ai-native-organization' else title
     if slug=='who-follows-up':
         display=title.replace('，','，<br>').replace('Have to','Have<br>to')
+    if slug=='who-decides':
+        display=title.replace('，','，<br>').replace(', ',',<br>')
     html=f"""<!doctype html>
 <html lang="{'zh-CN' if zh else 'en'}">
 <head>
